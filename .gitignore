@@ -1,0 +1,7 @@
+quill-env/
+whisper.cpp/
+piper-voices/
+*.wav
+__pycache__/
+*.pyc
+.DS_Store
